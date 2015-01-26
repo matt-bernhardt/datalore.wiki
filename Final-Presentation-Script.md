@@ -1,8 +1,7 @@
-TITLE: Hacking Open Access:
-MIT's cache of scholarship, dirty metadata, and the hidden ecosystem of a modern university
+# Hacking Open Access:
+# MIT's cache of scholarship, dirty metadata, and the hidden ecosystem of a modern university
 
-
-SECTION ONE: Introduction
+## SECTION ONE: Introduction
                           
 In 2009, the Massachusetts Institute of Technology’s faculty unanimously voted to collect all work published at the institute in an open access repository.
 
@@ -27,7 +26,7 @@ The metadata – information about who publishes, with whom, how often, where, a
 • A list of stories the data could tell in the future; and
 • Ways to improve MIT's OA data collection practices.
 
-SECTION TWO: Releasing the stories
+## SECTION TWO: Releasing the stories
 
 Question: How are attitudes toward open access changing over time?
 
@@ -59,7 +58,7 @@ Other questions worth exploring: [COULD WE MAKE THIS GRAPHIC]?
 • Does the size of a research center's graduate student pool correllate to faculty publishing?
 
 
-SECTION THREE: What else is possible? Our findings and recommendations
+## SECTION THREE: What else is possible? Our findings and recommendations
 
 Here's the thing about MIT's Open Access database and the way it's collected: the metadata is messy. 
 
@@ -89,7 +88,7 @@ A few basic pieces of metadata should be required for each item entered into the
 • Consistent format for dates
 
 
-SECTION FOUR: Background
+## SECTION FOUR: Background
 
 Open Access
 Open Access repositories provide free, online access to digital content, and it promotes access to scholarship by eliminating the fees that publishers charge libraries and other institutions for the privilege of looking at a journal’s contents. These fees -- which are negotiated independently between the publishers and institutions, and are treated as industry secrets -- create barriers to research. Therefore, many institutions are unable to afford subscriptions to a collection of journals comprehensive enough to support the work of a large number of scholars working in myriad research fields. Open Access breaks this barrier; promoting the use of research in courses, text mining, accessibility applications, and other projects.
@@ -121,14 +120,14 @@ Why is this significant for Open Access content? Well, if users are discovering 
 With nearly 15,000 item records, it appears that there are only seven mandatory elements: date accessioned, date available, eprint version (describing which version of the manuscript is included in the repository), MIT license, URI, dc.type, and dc.type.URI. As stated elsewhere on our site, it would be helpful if more of the fields were mandatory: contributor, title, and rights. Making publisher and date issued mandatory but a possible “null” value would ensure that metadata about publication was included if relevant. Overall, the metadata schema is effective in that it is enabling access to a large quantity of Open Access material, but it could be more effective with additional tweaks. 
 
 
-SECTION FIVE: Resources
+## SECTION FIVE: Resources
 Link to full data set
 Link to relational data set
 Link to Excel file
 List/links to tools used in creating the project
 Bibliography (see Bibliography)
 
-SECTION SIX: About this project
+## SECTION SIX: About this project
 
 Copy by: Betsy O'Donovan and Emily Weirich
 Data supplied by: Matt Berhnardt and MIT Libraries
@@ -138,9 +137,9 @@ Research by: Emily Weirich
 Ux and site design by: Effy Zhang
 Story design by: Betsy O'Donovan
 
-Photos/bios of team
-Matt Bernhardt is a web developer at the MIT Libraries, with interests in discovery systems and the movement toward openness -- in education, access, and software, and many other places. 
-Betsy O’Donovan, the editor and digital strategist for AIR and a 2013 Nieman fellow at Harvard, spends her time thinking about how tech and data can influence and improve journalism. 
-Ben Swanson plays with NLP and machine learning, working with geographical city data intersecting Twitter and the US Census.
-Emily Weirich recently earned her MLIS from Simmons College and has studied art history, photography, visual communication, and metadata; currently working in Access Services at the Harvard Fine Arts Library.
-Effy Zhang is an interaction designer, an MFA candidate in interactive design at the School of Visual Arts in New York, and has worked as a design intern at Samsung.
+### Photos/bios of team
+**Matt Bernhardt** is a web developer at the MIT Libraries, with interests in discovery systems and the movement toward openness -- in education, access, and software, and many other places. 
+**Betsy O’Donovan**, the editor and digital strategist for AIR and a 2013 Nieman fellow at Harvard, spends her time thinking about how tech and data can influence and improve journalism. 
+**Ben Swanson** plays with NLP and machine learning, working with geographical city data intersecting Twitter and the US Census.
+**Emily Weirich** recently earned her MLIS from Simmons College and has studied art history, photography, visual communication, and metadata; currently working in Access Services at the Harvard Fine Arts Library.
+**Effy Zhang** is an interaction designer, an MFA candidate in interactive design at the School of Visual Arts in New York, and has worked as a design intern at Samsung.
